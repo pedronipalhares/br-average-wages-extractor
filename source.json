@@ -1,0 +1,22 @@
+{
+  "name": "Brazil · Average wages",
+  "hosts": [
+    "apisidra.ibge.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_average_wages",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_AVERAGE_WAGES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
